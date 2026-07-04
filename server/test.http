@@ -1,0 +1,37 @@
+###Get Req
+GET http://localhost:5050/user-api
+###Create User
+POST http://localhost:5050/user-api/register
+Content-Type: application/json
+
+{
+    "username":"shiva_17",
+    "email":"shiva@gmail.com",
+    "password":"shiva12",
+    "role":"user"
+}
+###login user
+POST http://localhost:5050/auth-api/login
+Content-Type: application/json
+
+{
+    "username":"shiva_17",
+    "password":"shiva12"
+}
+###post 
+POST http://localhost:5050/auth-api/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNDc3M2I5ZDVkYTM0NTI0ZDc0ZTIxMSIsInVzZXJuYW1lIjoic2hpdmFfMTciLCJlbWFpbCI6InNoaXZhQGdtYWlsLmNvbSIsImlhdCI6MTc4MzE2NDg5NCwiZXhwIjoxNzgzMjUxMjk0fQ.pFpA_oUi82eVbD3eDsvbv0qApVMRQob8uFLowrpnWYE
+###get tables
+GET http://localhost:5050/table-api/tables/availability?date=2026-07-05&guests=4
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNDc3M2I5ZDVkYTM0NTI0ZDc0ZTIxMSIsInVzZXJuYW1lIjoic2hpdmFfMTciLCJlbWFpbCI6InNoaXZhQGdtYWlsLmNvbSIsImlhdCI6MTc4MzE2NDg5NCwiZXhwIjoxNzgzMjUxMjk0fQ.pFpA_oUi82eVbD3eDsvbv0qApVMRQob8uFLowrpnWYE
+###reserve a table
+POST http://localhost:5050/res-api/table/reserve
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNDc3M2I5ZDVkYTM0NTI0ZDc0ZTIxMSIsInVzZXJuYW1lIjoic2hpdmFfMTciLCJlbWFpbCI6InNoaXZhQGdtYWlsLmNvbSIsImlhdCI6MTc4MzE2NDg5NCwiZXhwIjoxNzgzMjUxMjk0fQ.pFpA_oUi82eVbD3eDsvbv0qApVMRQob8uFLowrpnWYE
+Content-Type: application/json
+
+{
+  "tableNo": 5,
+  "guests": 4,
+  "slot": "6:40 PM - 8:40 PM",
+  "date": "2026-07-05"
+}
